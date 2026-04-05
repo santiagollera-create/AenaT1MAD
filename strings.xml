@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AENA Llegadas T1 MAD</string>
+    <string name="terminal_t1">Terminal T1</string>
+    <string name="airport_mad">Aeropuerto Adolfo Suárez Madrid-Barajas</string>
+    <string name="arrivals">Llegadas</string>
+    <string name="refresh">Actualizar</string>
+    <string name="search_hint">Vuelo, aerolínea u origen…</string>
+    <string name="loading">Cargando vuelos…</string>
+    <string name="error_network">No se pudo conectar con AENA. Comprueba tu conexión a Internet.</string>
+    <string name="swipe_to_refresh">Desliza hacia abajo para actualizar</string>
+    <string name="data_source">Datos: AENA Infovuelos</string>
+    <string name="last_updated">Actualizado</string>
+    <string name="total_flights">Total vuelos</string>
+    <string name="landed">Aterrizado</string>
+    <string name="delayed">Retrasado</string>
+    <string name="cancelled">Cancelado</string>
+    <string name="expected">Previsto</string>
+    <string name="on_time">En hora</string>
+    <string name="origin">Origen</string>
+    <string name="scheduled_time">Hora prevista</string>
+    <string name="estimated_time">Hora estimada</string>
+    <string name="terminal">Terminal</string>
+    <string name="gate">Puerta</string>
+    <string name="belt">Cinta de equipaje</string>
+    <string name="aircraft">Aeronave</string>
+    <string name="code_share">Vuelo en código compartido</string>
+    <string name="filter_all">Todos</string>
+    <string name="no_flights">No hay vuelos para este filtro</string>
+</resources>

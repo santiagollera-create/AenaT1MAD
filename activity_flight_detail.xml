@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@color/aena_blue"
+            app:titleTextColor="@color/white"
+            app:navigationIconTint="@color/white" />
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Header card -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="4dp"
+                android:layout_marginBottom="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp"
+                    android:background="@color/aena_blue">
+
+                    <TextView
+                        android:id="@+id/tvDetailFlightNumber"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="IB118"
+                        android:textColor="@color/white"
+                        android:textSize="32sp"
+                        android:textStyle="bold"
+                        android:fontFamily="monospace" />
+
+                    <TextView
+                        android:id="@+id/tvDetailAirline"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Iberia"
+                        android:textColor="#BBDEFB"
+                        android:textSize="16sp"
+                        android:layout_marginTop="4dp" />
+
+                    <TextView
+                        android:id="@+id/tvDetailStatus"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="✅ Aterrizado"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="12dp" />
+
+                    <TextView
+                        android:id="@+id/tvDetailCodeShare"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="#FFE082"
+                        android:textSize="12sp"
+                        android:layout_marginTop="4dp"
+                        android:visibility="gone" />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Details card -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="2dp"
+                android:layout_marginBottom="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="INFORMACIÓN DEL VUELO"
+                        android:textSize="11sp"
+                        android:textColor="@color/aena_blue"
+                        android:textStyle="bold"
+                        android:letterSpacing="0.1"
+                        android:layout_marginBottom="12dp" />
+
+                    <!-- Origin -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="12dp">
+                        <TextView android:layout_width="120dp" android:layout_height="wrap_content" android:text="Origen" android:textColor="@color/on_surface_medium" android:textSize="14sp" />
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="horizontal">
+                            <TextView android:id="@+id/tvDetailOrigin" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Buenos Aires" android:textColor="@color/on_surface" android:textSize="14sp" android:textStyle="bold" />
+                            <TextView android:id="@+id/tvDetailOriginCode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" (EZE)" android:textColor="@color/on_surface_medium" android:textSize="14sp" android:layout_marginStart="4dp" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Scheduled time -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="12dp">
+                        <TextView android:layout_width="120dp" android:layout_height="wrap_content" android:text="Hora prevista" android:textColor="@color/on_surface_medium" android:textSize="14sp" />
+                        <TextView android:id="@+id/tvDetailScheduled" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="09:30" android:textColor="@color/on_surface" android:textSize="14sp" android:textStyle="bold" android:fontFamily="monospace" />
+                    </LinearLayout>
+
+                    <!-- Estimated time -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="12dp">
+                        <TextView android:layout_width="120dp" android:layout_height="wrap_content" android:text="Hora estimada" android:textColor="@color/on_surface_medium" android:textSize="14sp" />
+                        <TextView android:id="@+id/tvDetailEstimated" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="09:30" android:textColor="@color/on_surface" android:textSize="14sp" android:textStyle="bold" android:fontFamily="monospace" />
+                    </LinearLayout>
+
+                    <!-- Terminal -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="12dp">
+                        <TextView android:layout_width="120dp" android:layout_height="wrap_content" android:text="Terminal" android:textColor="@color/on_surface_medium" android:textSize="14sp" />
+                        <TextView android:id="@+id/tvDetailTerminal" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="T1" android:textColor="@color/on_surface" android:textSize="14sp" android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <!-- Gate -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="12dp">
+                        <TextView android:layout_width="120dp" android:layout_height="wrap_content" android:text="Puerta" android:textColor="@color/on_surface_medium" android:textSize="14sp" />
+                        <TextView android:id="@+id/tvDetailGate" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="A32" android:textColor="@color/on_surface" android:textSize="14sp" android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <!-- Belt -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="12dp">
+                        <TextView android:layout_width="120dp" android:layout_height="wrap_content" android:text="Cinta de equipaje" android:textColor="@color/on_surface_medium" android:textSize="14sp" />
+                        <TextView android:id="@+id/tvDetailBelt" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="5" android:textColor="@color/on_surface" android:textSize="14sp" android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <!-- Aircraft -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <TextView android:layout_width="120dp" android:layout_height="wrap_content" android:text="Aeronave" android:textColor="@color/on_surface_medium" android:textSize="14sp" />
+                        <TextView android:id="@+id/tvDetailAircraft" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="A330-200" android:textColor="@color/on_surface" android:textSize="14sp" />
+                    </LinearLayout>
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- AENA attribution -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:text="Datos: AENA Infovuelos · Adolfo Suárez Madrid-Barajas"
+                android:textColor="@color/on_surface_medium"
+                android:textSize="11sp"
+                android:gravity="center" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
